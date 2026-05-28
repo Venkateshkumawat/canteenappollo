@@ -1,0 +1,6 @@
+{
+  "name": "ApolloCare Canteen",
+  "description": "Smart Food & Diet Management System for Apollo Hospitals Jaipur, featuring multi-role workflows for Doctors, Patients, Admins, Kitchen, Delivery and Staff.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
